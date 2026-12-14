@@ -80,6 +80,8 @@ if (pkg !== undefined) {
   if (!/^\d+\.\d+\.\d+$/.test(pkg.version ?? '')) fail(`package.json: version ${pkg.version} is not x.y.z`)
   if (pkg.license !== 'MIT') fail('package.json: license must be MIT')
   if (pkg.private !== true) fail('package.json: private must stay true (a local bundle)')
+  if (pkg.engines?.dsh !== '^0.3.0-rc.2') fail(`package.json: engines.dsh must be ^0.3.0-rc.2, got ${JSON.stringify(pkg.engines?.dsh)}`)
+  if (pkg.engines?.node !== '>=20') fail(`package.json: engines.node must stay >=20, got ${JSON.stringify(pkg.engines?.node)}`)
 
   const exportsMap = pkg.exports ?? {}
   for (const key of ['.', './client', './package.json', './locale/*.json', './icon']) {

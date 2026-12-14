@@ -28,7 +28,8 @@
     "url": "https://github.com/Rayzenchen/dsh-workspace-running-indicator/issues"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
   },
   "meta": {
     "title": "折叠工作区运行指示器",
