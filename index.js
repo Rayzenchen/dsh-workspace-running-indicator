@@ -1,5 +1,5 @@
 /**
- * Host half of `@local/dsh-workspace-running-indicator` (1.0.0).
+ * Host half of `@local/dsh-workspace-running-indicator` (1.0.1).
  *
  * The feature is a browser-surface decoration: the package's `./client` export
  * reads the Client Session/Workspace state and draws the indicator into the

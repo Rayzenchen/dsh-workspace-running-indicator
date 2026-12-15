@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-workspace-running-indicator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "license": "MIT",

@@ -69,6 +69,10 @@ The plugin then appears in the Plugins page as "Folded workspace running indicat
 
 ## Changelog
 
+### 1.0.1
+
+DSH 0.3.0-rc.2 compatibility: declared `engines.dsh: ^0.3.0-rc.2` and refreshed the documentation; the ring and detection behaviour are unchanged.
+
 ### 1.0.0
 
 Formal release:
