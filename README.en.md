@@ -49,9 +49,9 @@ The plugin then appears in the Plugins page as "Folded workspace running indicat
 
 ## Compatibility
 
-- Compatible with DSH **0.3.0-rc.2** (the current running version): theme tokens, sidebar slot and row anchors were checked against that release's source. The native `StateDot` `ongoing` loader now uses span/CSS; this plugin still draws its own SVG with the same size, stroke and colour token.
+- Compatible with DSH **0.3.0-rc.4** (the current running version): theme tokens, sidebar slot, row anchors, and the Client services and snapshot shapes it uses were checked against that release's installed source; those seams did not change between rc.2 and rc.4. The native `StateDot` `ongoing` loader has used span/CSS since 0.3.0-rc.2; this plugin still draws its own SVG with the same size, stroke and colour token.
 - Since DSH 0.2.3 the Session status table is the nested service `uiSession.sessionStatus`; this plugin declares both the parent service and that full dotted name in its Cordis `inject` (fixed in 0.0.3).
-- `engines.dsh` is declared as `^0.3.0-rc.2`: the lower bound copies the current running version exactly, including its prerelease suffix. Do not rewrite it to `^0.3.0`, which rejects `0.3.0-rc.2`.
+- `engines.dsh` is declared as `^0.3.0-rc.4`: the lower bound copies the current running version exactly, including its prerelease suffix. Do not rewrite it to `^0.3.0`, which rejects `0.3.0-rc.4`.
 
 ## Known limits
 
@@ -68,6 +68,10 @@ The plugin then appears in the Plugins page as "Folded workspace running indicat
 - No Harness Client package is imported; only theme tokens and plain DOM are used.
 
 ## Changelog
+
+### 1.0.2
+
+DSH 0.3.0-rc.4 compatibility: declared `engines.dsh: ^0.3.0-rc.4`, rechecked compatibility against the installed source and refreshed the docs; code and behaviour unchanged.
 
 ### 1.0.1
 
@@ -98,7 +102,7 @@ First version, same behaviour.
 
 - Release check: `npm run check` — `verify` validates the manifest and shipped files, version consistency, locales, detail documents and image, artwork limits, and the client half's shipped constants and isolation rules; `test` loads the real `client.js` into a jsdom sidebar page and runs 11 behaviour cases (appears, disappears on expand/finish, subagent-only, archived, ungrouped, locale switch, re-render recovery, fallback anchor, unload cleanup).
 - CI runs the syntax checks, `verify` and the behaviour suite on every push.
-- Checked line by line against the installed DSH 0.3.0-rc.2 source: theme tokens, row anchors, sidebar slot and layout variables, and the `uiSession.sessionStatus` service (the native StateDot implementation has changed; see Compatibility).
+- Checked line by line against the installed DSH 0.3.0-rc.4 source: theme tokens, row anchors, sidebar slot and layout variables, the `uiSession.sessionStatus` service, the Session/Workspace snapshot shapes, and the relevant rc.2→rc.4 source delta (the native StateDot has used span/CSS since 0.3.0-rc.2; see Compatibility).
 - Visual behaviour was confirmed by the author in daily use; 1.0.0 changes only the fallback anchor, locales and release material.
 
 ## Licence

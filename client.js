@@ -1,5 +1,5 @@
 /**
- * Client half of `@local/dsh-workspace-running-indicator` (1.0.1).
+ * Client half of `@local/dsh-workspace-running-indicator` (1.0.2).
  *
  * What it does
  * ------------
